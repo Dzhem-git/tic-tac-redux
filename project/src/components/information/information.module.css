@@ -1,0 +1,11 @@
+.information {
+	font-size: 24px;
+	text-align: center;
+	margin: 10px 0;
+	padding: 15px;
+	min-height: 10px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: #333;
+}
